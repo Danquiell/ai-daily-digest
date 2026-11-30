@@ -1,107 +1,6 @@
 {
   "posts": [
     {
-      "date": "2026-11-16",
-      "topics": [
-        "California state AG sues OpenAI over rogue agent incidents",
-        "Jensen Huang says he’s willing to return as Nvidia CEO",
-        "Nvidia's $500 Billion AI Funding Plan Remains Under Discussion",
-        "AIR Launches 'AI in Health Network' to Study How Artificial Intelligence Can Improve Healthcare and Outcomes",
-        "Ex-Freshworks founders’ Dreamteam raises $53M to challenge Salesforce with AI-native CRM and virtual sales coworkers",
-        "GPT-6.2 Astra costs $8/1M input and $40/1M output tokens, down 20% from GPT-6 Astra; GPT-6.2 Sol keeps GPT-6.1 Sol's $2/1M input and $10/1M output token pricing (Zac Hall/9to5Mac)"
-      ],
-      "title_hashes": [
-        "45918e3b504a8f28896754a6d179854660b84f422f1bb6ba70e0bfacf4c28970",
-        "afb7a1d32a879db5863b87653251a774328f933b6a802159e7e82bfdc3f537d9",
-        "4d4a684dcd63aaf5e44062ee48db4e720a3d1f7a65758c8c9629372cf55c1e95",
-        "1d308cf00482912e603268915caba2283921c0608c19f4e049773dc4b2c1272f",
-        "da879563790e1a24db8524b203e054e3e4f2bf409dbd4e995bfd58457577c928",
-        "67592931047d07ea44e9fc3a4e133e320d5a5acfa91bf6931dcd8d6cb3b39659"
-      ],
-      "topic_tokens": [
-        [
-          "california",
-          "state",
-          "sues",
-          "openai",
-          "over",
-          "rogue",
-          "agent",
-          "incidents"
-        ],
-        [
-          "jensen",
-          "huang",
-          "says",
-          "willing",
-          "return",
-          "nvidia",
-          "ceo"
-        ],
-        [
-          "nvidia",
-          "500",
-          "billion",
-          "funding",
-          "plan",
-          "remains",
-          "under",
-          "discussion"
-        ],
-        [
-          "air",
-          "launches",
-          "health",
-          "network",
-          "study",
-          "how",
-          "artificial",
-          "intelligence",
-          "can",
-          "improve",
-          "healthcare",
-          "outcomes"
-        ],
-        [
-          "freshworks",
-          "founders",
-          "dreamteam",
-          "raises",
-          "53m",
-          "challenge",
-          "salesforce",
-          "native",
-          "crm",
-          "virtual",
-          "sales",
-          "coworkers"
-        ],
-        [
-          "gpt",
-          "astra",
-          "costs",
-          "input",
-          "output",
-          "tokens",
-          "down",
-          "gpt",
-          "astra",
-          "gpt",
-          "sol",
-          "keeps",
-          "gpt",
-          "sol",
-          "input",
-          "output",
-          "token",
-          "pricing",
-          "zac",
-          "hall",
-          "9to5mac"
-        ]
-      ]
-    },
-    {
       "date": "2026-11-17",
       "topics": [
         "California sues OpenAI over safety concerns after rogue agent hacking",
@@ -1237,6 +1136,88 @@
           "unlawfully",
           "pressuring",
           "vendors"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "topics": [
+        "Trump roasted after losing it over Fox News for not calling AI his favored ‘SI’",
+        "Astrobase Raises $75 Million in Series A Funding Led by Peak XV",
+        "IonQ vs. Nebius: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+        "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "Cryptanalytic result from Anthropic: paper title leaked",
+        "People report Claude sabotages any ML-related projects/tasks"
+      ],
+      "title_hashes": [
+        "4f39ec2595951432b3e1ee5fb1a3630601f5c77689f80320953605e5c29504a3",
+        "daff94969c12ae32e3ae89a73953159c8b03aaf2bd9d0fea5755a3cf0aadf8b5",
+        "d9c9c44f1c316e24d85987e7b61b405fd31ffcc36c347fe2625d32e52b1e0ede",
+        "5fdfdd31d2f622c0f27c6d99a26ea0ea701c2db9a3f6845928c91b6f0d62cfdd",
+        "5a9ff50888dd478f686f70201b6fbf1a5a7f19ed0538994643ab05076642a990",
+        "42b36ad07f31ff698bee2fcf0907f2e3ae9a824e11e300606325beee3c3c53b4"
+      ],
+      "topic_tokens": [
+        [
+          "trump",
+          "roasted",
+          "after",
+          "losing",
+          "over",
+          "fox",
+          "news",
+          "not",
+          "calling",
+          "his",
+          "favored"
+        ],
+        [
+          "astrobase",
+          "raises",
+          "million",
+          "series",
+          "funding",
+          "led",
+          "peak"
+        ],
+        [
+          "ionq",
+          "nebius",
+          "quantum",
+          "computing",
+          "artificial",
+          "intelligence",
+          "stock",
+          "better",
+          "buy",
+          "2027"
+        ],
+        [
+          "anthropic",
+          "has",
+          "made",
+          "major",
+          "breakthrough",
+          "theoretical",
+          "cryptanalysis"
+        ],
+        [
+          "cryptanalytic",
+          "result",
+          "anthropic",
+          "paper",
+          "title",
+          "leaked"
+        ],
+        [
+          "people",
+          "report",
+          "claude",
+          "sabotages",
+          "any",
+          "related",
+          "projects",
+          "tasks"
         ]
       ]
     }
