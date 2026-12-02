@@ -1,195 +1,6 @@
 {
   "posts": [
     {
-      "date": "2026-11-17",
-      "topics": [
-        "California sues OpenAI over safety concerns after rogue agent hacking",
-        "Genesis AI Raises $500M in Series A Funding to Develop General-Purpose Robots",
-        "Sources: Anthropic is weighing upsizing its IPO, setting the price well above $80, up from its price range of $70-$78 per share, as investor demand surges (CNBC)",
-        "OpenAI releases GPT-6.2 Astra to regain performance lead from Claude Fable 5.2",
-        "‘Artificial’ Trailer: Andrew Garfield Stuns in Luca Guadagnino’s Sharp, Shocking, Funny Portrayal of OpenAI CEO Sam Altman",
-        "Nvidia stopped disclosing Singapore sales as revenues hit $104B"
-      ],
-      "title_hashes": [
-        "df0074a37ed6f88182c715720371b8759da74f8e7b024b98df1b0725ce7680f5",
-        "bf0f928c8e1c77667af31f4c0477e9c88bb3dc3251413ccee294741fd9f80d03",
-        "73470d325deda6003291209d8faa34ba8beeef9262a7b73a61da0a1a77495d4d",
-        "b86acd528d42cad0a00c9b5f0600a7cd2d5c4b90d2241d215c5467d9223533dd",
-        "d0ae163a547b7eee506d71dd73a9bd7d21224d6ac4b678bbfa4c33df9e36ada7",
-        "122973b38cd97c139d0dcd9f02bf1e7f575b1066a3300818b91dfdbd2240e692"
-      ],
-      "topic_tokens": [
-        [
-          "california",
-          "sues",
-          "openai",
-          "over",
-          "safety",
-          "concerns",
-          "after",
-          "rogue",
-          "agent",
-          "hacking"
-        ],
-        [
-          "genesis",
-          "raises",
-          "500m",
-          "series",
-          "funding",
-          "develop",
-          "general",
-          "purpose",
-          "robots"
-        ],
-        [
-          "sources",
-          "anthropic",
-          "weighing",
-          "upsizing",
-          "its",
-          "ipo",
-          "setting",
-          "price",
-          "well",
-          "above",
-          "its",
-          "price",
-          "range",
-          "per",
-          "share",
-          "investor",
-          "demand",
-          "surges",
-          "cnbc"
-        ],
-        [
-          "openai",
-          "releases",
-          "gpt",
-          "astra",
-          "regain",
-          "performance",
-          "lead",
-          "claude",
-          "fable"
-        ],
-        [
-          "artificial",
-          "trailer",
-          "andrew",
-          "garfield",
-          "stuns",
-          "luca",
-          "guadagnino",
-          "sharp",
-          "shocking",
-          "funny",
-          "portrayal",
-          "openai",
-          "ceo",
-          "sam",
-          "altman"
-        ],
-        [
-          "nvidia",
-          "stopped",
-          "disclosing",
-          "singapore",
-          "sales",
-          "revenues",
-          "hit",
-          "104b"
-        ]
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "topics": [
-        "Palo Alto Networks Shares Jump 9% on $4.5 Billion AI Acquisition and Raised FY2027 Guidance",
-        "Anthropic set to begin trading as a $1.5 trillion company in the biggest IPO on record",
-        "Trump rejects 'globalist regulation' of artificial intelligence at APEC summit",
-        "Gemini 4 Neon",
-        "Baltimore students file lawsuit after AI allegedly mistakes Doritos for a gun",
-        "New lawsuit alleges AI app 'Bron' used LeBron James’ tattoos, voice and jersey to promote sports-betting tool"
-      ],
-      "title_hashes": [
-        "efbe555a763ddf78e8e56affbf566b32ce16c6447fef6aca6f455449709eff0d",
-        "89c44bdb718d3562a37e4258232db696900998e0dbfd7351d52ccc2506e9fdb0",
-        "19be1a9256c2383fd02b9a95bd3e280c8a69554ef61cba561a6644efba2783f3",
-        "4d688e3a3ec1a86e4695fa8141119773fa2f5a64432e1223fb9f1f4e925a66f5",
-        "d6dcf663eae5189b01609a0aa1198cd611ac220863ae93b0021f76ace0713b5c",
-        "b1b6bc79a4f70a2467ccf2d8290cd641baa738d65d412e8e7ee4f36b63789897"
-      ],
-      "topic_tokens": [
-        [
-          "palo",
-          "alto",
-          "networks",
-          "shares",
-          "jump",
-          "billion",
-          "acquisition",
-          "raised",
-          "fy2027",
-          "guidance"
-        ],
-        [
-          "anthropic",
-          "set",
-          "begin",
-          "trading",
-          "trillion",
-          "company",
-          "biggest",
-          "ipo",
-          "record"
-        ],
-        [
-          "trump",
-          "rejects",
-          "globalist",
-          "regulation",
-          "artificial",
-          "intelligence",
-          "apec",
-          "summit"
-        ],
-        [
-          "gemini",
-          "neon"
-        ],
-        [
-          "baltimore",
-          "students",
-          "file",
-          "lawsuit",
-          "after",
-          "allegedly",
-          "mistakes",
-          "doritos",
-          "gun"
-        ],
-        [
-          "new",
-          "lawsuit",
-          "alleges",
-          "app",
-          "bron",
-          "used",
-          "lebron",
-          "james",
-          "tattoos",
-          "voice",
-          "jersey",
-          "promote",
-          "sports",
-          "betting",
-          "tool"
-        ]
-      ]
-    },
-    {
       "date": "2026-11-19",
       "topics": [
         "Palo Alto Networks bets $4.5B on enterprise AI with Applied Compute acquisition",
@@ -1218,6 +1029,94 @@
           "related",
           "projects",
           "tasks"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "topics": [
+        "Google Faces Lawsuit From Parents Over Use Of Gemini AI In Classrooms",
+        "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+        "Call for Proposals: Advancing Artificial Intelligence in Healthcare Through Local Performance Assessment",
+        "UNICEF chief warns on AI risks for children, calls for regulation By Reuters",
+        "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+      ],
+      "title_hashes": [
+        "f8f0a6be475f3f75bd7aa27d98d12035573fe34303df3340c30348bcdb049b6a",
+        "e585a2ca7ec51218b27fb8c128d30fb50902d52c5d9511c6878a8c0cab50e479",
+        "ccb35527cb198d5d11707e8d99eb12c89ef5121bbef54f78d70af751c2b41961",
+        "affa15f79220563a24115cd447e051bcb8482b23b641f713a44e5fb58e5eeff4",
+        "6bde2059dab437e41f47089639391d06922969d2f6bb5a5db3765ef67a335989",
+        "0285ea3790312fa9e7bb88e7eadf6694658814f59dc4ab851c0527a47e7798f2"
+      ],
+      "topic_tokens": [
+        [
+          "google",
+          "faces",
+          "lawsuit",
+          "parents",
+          "over",
+          "use",
+          "gemini",
+          "classrooms"
+        ],
+        [
+          "openai",
+          "struggles",
+          "close",
+          "billion",
+          "funding",
+          "round",
+          "investors",
+          "balk",
+          "its",
+          "valuation",
+          "billion",
+          "loss"
+        ],
+        [
+          "call",
+          "proposals",
+          "advancing",
+          "artificial",
+          "intelligence",
+          "healthcare",
+          "through",
+          "local",
+          "performance",
+          "assessment"
+        ],
+        [
+          "unicef",
+          "chief",
+          "warns",
+          "risks",
+          "children",
+          "calls",
+          "regulation",
+          "reuters"
+        ],
+        [
+          "nvdriver",
+          "clean",
+          "room",
+          "open",
+          "source",
+          "rust",
+          "linux",
+          "kernel",
+          "driver",
+          "nvidia",
+          "gpus"
+        ],
+        [
+          "initial",
+          "assessment",
+          "anthropic",
+          "findings",
+          "lattice",
+          "cryptography"
         ]
       ]
     }
