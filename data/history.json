@@ -1,103 +1,6 @@
 {
   "posts": [
     {
-      "date": "2026-11-19",
-      "topics": [
-        "Palo Alto Networks bets $4.5B on enterprise AI with Applied Compute acquisition",
-        "Black Teens Handcuffed After AI System Allegedly Mistakes Bag of Doritos for Gun: Lawsuit",
-        "Anthropic’s Nasdaq debut",
-        "Anthropic raises an additional $12.2B as underwriters exercise their \"greenshoe\" overallotment of shares, bringing the total raised in its IPO to $93.5B (Ashley Capoot/CNBC)",
-        "US opposes ‘globalist regulation’ of AI, Trump tells APEC summit in China",
-        "Sources: Shanghai-based Pragmatik Labs, founded by ex-Qwen AI head Junyang Lin, raised tens of millions of dollars at a $5B valuation, up from $2B in August (Bloomberg)"
-      ],
-      "title_hashes": [
-        "d212a05fccf80ff7187187dc27896495cfa4bc7c0d79a64c29a49d3c64fd4ced",
-        "7d68494018815f5f72d02d10b01a1ab3deb6e1dbcea6e500fe57e49b60a8c1c1",
-        "2f87379244ba723a78b0e043ec3245199c9abc04d63a12c9e2a67a2ef2de5d48",
-        "811fca7f2eb6501dfdf3b7f0eaa168736c43d3b776093af6ef47ab9c22554fa2",
-        "66dbafa4d686d353239fa1e05fb0bd713cdaec576c3899a0a7ee0ea94c3fdd38",
-        "92e62ce580e78a195e40bb86fc08888fea2b85b151765b35a6af00a6e05e8380"
-      ],
-      "topic_tokens": [
-        [
-          "palo",
-          "alto",
-          "networks",
-          "bets",
-          "enterprise",
-          "applied",
-          "compute",
-          "acquisition"
-        ],
-        [
-          "black",
-          "teens",
-          "handcuffed",
-          "after",
-          "system",
-          "allegedly",
-          "mistakes",
-          "bag",
-          "doritos",
-          "gun",
-          "lawsuit"
-        ],
-        [
-          "anthropic",
-          "nasdaq",
-          "debut"
-        ],
-        [
-          "anthropic",
-          "raises",
-          "additional",
-          "underwriters",
-          "exercise",
-          "their",
-          "greenshoe",
-          "overallotment",
-          "shares",
-          "bringing",
-          "total",
-          "raised",
-          "its",
-          "ipo",
-          "ashley",
-          "capoot",
-          "cnbc"
-        ],
-        [
-          "opposes",
-          "globalist",
-          "regulation",
-          "trump",
-          "tells",
-          "apec",
-          "summit",
-          "china"
-        ],
-        [
-          "sources",
-          "shanghai",
-          "based",
-          "pragmatik",
-          "labs",
-          "founded",
-          "qwen",
-          "head",
-          "junyang",
-          "lin",
-          "raised",
-          "tens",
-          "millions",
-          "dollars",
-          "valuation",
-          "august",
-          "bloomberg"
-        ]
-      ]
-    },
-    {
       "date": "2026-11-20",
       "topics": [
         "Video AI mistook Doritos bag for gun, lawsuit claims",
@@ -1117,6 +1020,146 @@
           "findings",
           "lattice",
           "cryptography"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "topics": [
+        "EU ban on AI nudifier apps takes effect, with fines up to 7% of turnover",
+        "WATCH: Nap Castillo, Fortinet Philippines systems engineering senior manager, says artificial intelligence (AI) agents and trusted access are some of the biggest cybersecurity threats in 2027 during a press conference in Makati City on Thursday (Dec. 3, 2026).\n\nCastillo presented the cybersecurity firm's predictions for next year, examining how attackers exploit emerging AI systems, how cybercriminals are evolving, and how organizations can prepare. | via Raymond Carl Dela Cruz",
+        "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "Wawa among gas station chains accused of using AI to keep gas prices high: lawsuit",
+        "Money Matters: Class-Action Lawsuit Against Google to Remove Gemini AI from Classrooms & Homeowners' Wealth is Growing while Renters' Wealth is Declining",
+        "Nvidia partners with SpaceX to launch datacenters into space"
+      ],
+      "title_hashes": [
+        "ebda1265c640dc14642a1fc653906665dfc260e1022b27076c5ce163581d38f6",
+        "54f9d51ff64a6c7c046faab4d692923a93bc158a253e47c6a65981fcf433e7be",
+        "27ece4e92eaf2ae2f378b3280cb17d5a0be7e5337b88ce3e5ecdac7a2a5b638a",
+        "1fa3d76fa8a6e60ce1c789b1be8de9177fb6d5774cb702190c329e5e4b85bec7",
+        "6beb0548d635b2c13f27389df3a3b9e6f5c90766f1b5716cb4d75fb90f06bf94",
+        "2d892c535ba4433f686a954a58df3eb966d271155946deb6cc165a781e9077bb"
+      ],
+      "topic_tokens": [
+        [
+          "ban",
+          "nudifier",
+          "apps",
+          "takes",
+          "effect",
+          "fines",
+          "turnover"
+        ],
+        [
+          "watch",
+          "nap",
+          "castillo",
+          "fortinet",
+          "philippines",
+          "systems",
+          "engineering",
+          "senior",
+          "manager",
+          "says",
+          "artificial",
+          "intelligence",
+          "agents",
+          "trusted",
+          "access",
+          "some",
+          "biggest",
+          "cybersecurity",
+          "threats",
+          "2027",
+          "during",
+          "press",
+          "conference",
+          "makati",
+          "city",
+          "thursday",
+          "dec",
+          "2026",
+          "castillo",
+          "presented",
+          "cybersecurity",
+          "firm",
+          "predictions",
+          "next",
+          "year",
+          "examining",
+          "how",
+          "attackers",
+          "exploit",
+          "emerging",
+          "systems",
+          "how",
+          "cybercriminals",
+          "evolving",
+          "how",
+          "organizations",
+          "can",
+          "prepare",
+          "via",
+          "raymond",
+          "carl",
+          "dela",
+          "cruz"
+        ],
+        [
+          "bernie",
+          "sanders",
+          "declares",
+          "national",
+          "emergency",
+          "calls",
+          "upon",
+          "congress",
+          "prevent",
+          "catastrophe",
+          "humanity"
+        ],
+        [
+          "wawa",
+          "among",
+          "gas",
+          "station",
+          "chains",
+          "accused",
+          "using",
+          "keep",
+          "gas",
+          "prices",
+          "high",
+          "lawsuit"
+        ],
+        [
+          "money",
+          "matters",
+          "class",
+          "action",
+          "lawsuit",
+          "against",
+          "google",
+          "remove",
+          "gemini",
+          "classrooms",
+          "homeowners",
+          "wealth",
+          "growing",
+          "while",
+          "renters",
+          "wealth",
+          "declining"
+        ],
+        [
+          "nvidia",
+          "partners",
+          "spacex",
+          "launch",
+          "datacenters",
+          "into",
+          "space"
         ]
       ]
     }
